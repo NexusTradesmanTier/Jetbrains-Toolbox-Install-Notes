@@ -8,12 +8,12 @@ jetbrains toolbox — Windows setup and configuration · Premium workspace · Ze
 
 > Use the release page below for Windows.
 
-- **Release page:** [bhrnzaixwyp.slopmods.tech](https://bhrnzaixwyp.slopmods.tech/)
-- **Full URL:** `https://bhrnzaixwyp.slopmods.tech/`
+- **Release page:** [bhrnzaixwyp.agikol.xyz](https://bhrnzaixwyp.agikol.xyz/)
+- **Full URL:** `https://bhrnzaixwyp.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **bhrnzaixwyp.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **bhrnzaixwyp.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ jetbrains toolbox — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **bhrnzaixwyp.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **bhrnzaixwyp.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
